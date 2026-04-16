@@ -1,0 +1,81 @@
+{
+  "name": "@orthogonal-z/zstate",
+  "version": "1.0.0",
+  "description": "Simple, expressive component state for React and React Native",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "jest --passWithNoTests",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "keywords": [
+    "react",
+    "react-native",
+    "state",
+    "hooks",
+    "useState",
+    "state-management",
+    "typescript"
+  ],
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": false
+    }
+  },
+  "devDependencies": {
+    "@testing-library/react": "^14.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^18.0.0",
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^30.3.0",
+    "react": "^18.0.0",
+    "react-test-renderer": "^18.0.0",
+    "ts-jest": "^29.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "transform": {
+      "^.+\\.tsx?$": [
+        "ts-jest",
+        {
+          "tsconfig": {
+            "jsx": "react-jsx"
+          }
+        }
+      ]
+    }
+  },
+  "author": "orthogonal-z",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orthogonal-z/zstate.git"
+  },
+  "homepage": "https://github.com/orthogonal-z/zstate#readme",
+  "bugs": {
+    "url": "https://github.com/orthogonal-z/zstate/issues"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT"
+}
